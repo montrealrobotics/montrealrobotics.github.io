@@ -911,4 +911,11 @@ naoki_shitanda:
     webpage: "https://naoki04.github.io/"
     advisor: Glen Berseth
     interests: "Reinforcement Learning, Exploration, Robotics"
-    
+
+naser_kazemi:
+    display_name: Naser Kazemi
+    role: intern
+    advisor: Glen Berseth
+    coadvisor: Tabitha Edith Lee
+    image: /img/people/naser.webp
+    interests: "World Models, Causality, Reinforcement Learning"
