@@ -40,6 +40,7 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1 # v1.115.3
         with:
+          ruby-version: '3.2' # latest 3.2.x; newer runner images only ship the latest patch release
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 1 # Increment this number if you need to re-download cached gems
       - name: Install Bundler
