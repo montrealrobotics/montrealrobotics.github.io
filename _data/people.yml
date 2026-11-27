@@ -75,7 +75,7 @@ samer:
     display_name: "Samer Nashed"
     webpage: "https://samernashed.github.io/"
     advisor: Liam Paull
-    role: postdoc
+    role: postdoc-alum
     image: /img/people/samer.jpg
 
 
@@ -93,7 +93,7 @@ cyrus:
     display_name: "Cyrus Neary"
     webpage: "https://www.cyrusneary.com/"
     advisor: Glen Berseth
-    role: postdoc
+    role: postdoc-alum
     image: /img/people/cyrus.jpg
 
 kirsty:
@@ -460,8 +460,11 @@ rey:
 
 michael-p:
     display_name: Michael Przystupa
-    role: visitor
+    webpage: "https://www.linkedin.com/in/michael-przystupa-984816120/"
+    advisor: Glen Berseth
+    role: postdoc
     image: /img/people/michael-p.png
+    interests: "Robotics, Reinforcement Learning, NSERC Postdoctoral Fellow"
 
 kaustubh:
     display_name: "Kaustubh Mani"
